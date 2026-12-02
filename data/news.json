@@ -1,13 +1,91 @@
 {
-  "updated_at": "2026-12-03 02:41 KST",
-  "last_automatic_update_at": "2026-12-03 02:41 KST",
-  "automatic_cycle_started_at": "2026-12-03 02:27 KST",
+  "updated_at": "2026-12-03 03:26 KST",
+  "last_automatic_update_at": "2026-12-03 03:26 KST",
+  "automatic_cycle_started_at": "2026-12-03 03:13 KST",
   "publication_window": {
-    "from": "2026-12-02 02:27 KST",
-    "to": "2026-12-03 02:27 KST"
+    "from": "2026-12-02 03:13 KST",
+    "to": "2026-12-03 03:13 KST"
   },
-  "today_verified_count": 1,
+  "today_verified_count": 3,
   "current_items": [
+    {
+      "id": "2cf591e1e85f",
+      "sector": "semiconductor",
+      "region": "domestic",
+      "category": "산업",
+      "title": "HBM 이은 '낸드 전쟁'…삼성 'zNAND-O' vs SK 'HBF' 격돌",
+      "source": "전자신문",
+      "published": "2026-12-02 13:40",
+      "collected": "2026-12-03",
+      "link": "https://www.etnews.com/20261202000269",
+      "rss_description": "삼성전자와 SK하이닉스가 '포스트 HBM(Beyond HBM)' 시대를 겨냥해 낸드플래시 기반 차세대 인공지능(AI) 메모리 전선에서 맞붙는다. 각각 온디바이스용 'zNAND-O'와 데이터센터·에이전틱 AI 중심의 '고대역폭플래시(HBF)'를 전면에 내세우며 뚜렷한 전략적 노선 차이를 드러냈다. 대한전자공학회 반도체소사이어티는 2일 서울 한국반도체산업협회에서 '제7회 메모리 중심 컴퓨팅의 미래와 도전 워크샵'을 개최했다. 이날 양사는 포스트 H",
+      "score": 29,
+      "source_type": "산업 전문언론",
+      "source_rank": 5,
+      "verified_source": true,
+      "overview": "삼성전자와 SK하이닉스가 '포스트 HBM' 시대를 대비하여 낸드플래시 기반의 차세대 AI 메모리 기술을 공개하고 본격적인 경쟁을 예고했다. 삼성전자는 온디바이스 AI를 겨냥한 'zNAND-O'를, SK하이닉스는 데이터센터 및 AI 워크스테이션을 위한 '고대역폭플래시(HBF)'를 전면에 내세웠다. 두 기업은 2일 열린 '제7회 메모리 중심 컴퓨팅의 미래와 도전 워크샵'에서 각자의 기술 로드맵을 발표하며 뚜렷한 전략적 차이를 드러냈다.",
+      "key_points": [
+        "삼성전자의 zNAND-O는 온디바이스 AI 환경에서 D램 역할을 일부 대체하며, 2028년 샘플링을 거쳐 2029~2030년 시장 출시를 목표로 한다.",
+        "SK하이닉스의 HBF는 HBM 대비 10배 이상 용량과 기존 SSD 대비 100배 이상의 대역폭을 지향하며, 오픈컴퓨트프로젝트(OCP) 생태계를 통해 내년 1월 스펙 1.0 발표를 준비 중이다.",
+        "zNAND-O는 하이브리드 구조를 통해 D램 단독 시스템 대비 메모리 원가를 6분의 1로 낮추고, 온디바이스 AI 기기의 손익분기점을 3년 수준으로 줄일 것으로 추산된다."
+      ],
+      "numbers": [
+        "2028년",
+        "2029~2030년",
+        "3마이크로초",
+        "100GB/s",
+        "200GB/s",
+        "400GB/s"
+      ],
+      "keywords": [
+        "zNAND-O",
+        "HBF",
+        "온디바이스 AI",
+        "낸드플래시",
+        "포스트 HBM"
+      ],
+      "stated_outlook": "삼성전자는 zNAND-O를 통해 온디바이스 AI 기기의 손익분기점을 12년 이상에서 3년 수준으로 단축할 것으로 기대하며, SK하이닉스는 HBF가 데이터센터를 시작으로 AI 워크스테이션과 PC까지 확장될 것으로 구상하고 있다."
+    },
+    {
+      "id": "b2f4dd4a3ab6",
+      "sector": "semiconductor",
+      "region": "domestic",
+      "category": "기술·공정",
+      "title": "[ET단상] 수출 1조달러, 반도체와 소재·부품·장비가 함께 쓴 기록",
+      "source": "전자신문",
+      "source_type": "산업 전문언론",
+      "published": "2026-12-02 16:00",
+      "collected": "2026-12-03",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9GZWxYN1RkM1J1MEhWX19TN0Nzc2k0SnB3alRtSkpWRzVJMGZZWmZwODJPVTdIVzZFVzljWlBQYjBPWUd2YTBhRFBLelZsZw?oc=5",
+      "trusted_headline": true,
+      "verified_source": false,
+      "summary_status": "link_only",
+      "overview": "원문 자동접근이 제한되어 제목과 원문 링크를 표시합니다.",
+      "key_points": [],
+      "numbers": [],
+      "keywords": [],
+      "stated_outlook": ""
+    },
+    {
+      "id": "6058f2058335",
+      "sector": "semiconductor",
+      "region": "domestic",
+      "category": "산업",
+      "title": "OCI, SK실트론과 반도체용 폴리실리콘 공급 계약…8065억 규모",
+      "source": "전자신문",
+      "source_type": "산업 전문언론",
+      "published": "2026-12-02 14:13",
+      "collected": "2026-12-03",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFAwdDY0aFN3Sjg1VXRZRGF3VWMwSl9LbmlRVmNicl9qVFE0TTU5YWxEckhLaVZYUy1QLUpqRGtVQUpqQU9hN2dFQy1OWlh2dw?oc=5",
+      "trusted_headline": true,
+      "verified_source": false,
+      "summary_status": "link_only",
+      "overview": "원문 자동접근이 제한되어 제목과 원문 링크를 표시합니다.",
+      "key_points": [],
+      "numbers": [],
+      "keywords": [],
+      "stated_outlook": ""
+    },
     {
       "id": "55e9735cec86",
       "sector": "battery",
