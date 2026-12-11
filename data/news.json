@@ -1,13 +1,145 @@
 {
-  "updated_at": "2026-12-11 20:56 KST",
-  "last_automatic_update_at": "2026-12-11 20:56 KST",
-  "automatic_cycle_started_at": "2026-12-11 20:34 KST",
+  "updated_at": "2026-12-11 21:10 KST",
+  "last_automatic_update_at": "2026-12-11 21:10 KST",
+  "automatic_cycle_started_at": "2026-12-11 21:01 KST",
   "publication_window": {
-    "from": "2026-12-10 20:34 KST",
-    "to": "2026-12-11 20:34 KST"
+    "from": "2026-12-10 21:01 KST",
+    "to": "2026-12-11 21:01 KST"
   },
-  "today_verified_count": 0,
-  "current_items": [],
+  "today_verified_count": 5,
+  "current_items": [
+    {
+      "id": "fc33a9952a53",
+      "sector": "semiconductor",
+      "region": "domestic",
+      "category": "기술·공정",
+      "title": "'EUV 레이저 강자' 트럼프, 광패키징 시장 정조준",
+      "source": "디일렉",
+      "published": "2026-12-11 04:14",
+      "collected": "2026-12-11",
+      "link": "https://www.thelec.kr/news/articleView.html?idxno=66662",
+      "rss_description": "독일 레이저 장비기업 트럼프(TRUMPF)가 광패키징(CPO), 합성 다이아몬드 등 차세대 반도체 패키징 시장에 진출한다고 10일 밝혔다.베르톨트 슈미트 트럼프 최고기술책임자(CTO)는 10일 서울 마포 한국트럼프 본사에서 열린 기자간담회에서 \"향후 5~10년간 CPO 시장이 성장할 것으로 본다\"며 \"한국과 대만 기업들로부터 긍정적인 반응을 얻고 있다\"고 말했다.CPO는 빛으로 데이터를 주고받는 광소자를 반도체와 한 패키지로 만든 것이다. 기존 구리 배선은 데이터 전송 속도가 빨라질수록 신호 손실과 전력 소비량이 커진다. CPO는",
+      "score": 47,
+      "source_type": "산업 전문언론",
+      "source_rank": 5,
+      "verified_source": true,
+      "overview": "독일 레이저 장비기업 트럼프(TRUMPF)가 광패키징(CPO)과 합성 다이아몬드 등 차세대 반도체 패키징 시장에 진출한다. 트럼프는 광엔진용 유리 부품 제조를 위한 자동화 생산라인과 합성 다이아몬드 기반의 인터포저 공정을 개발하고 있다. 현재 해당 기술들에 대한 공정 최적화 및 검증 단계를 거치고 있으며, 향후 시장 성장에 맞춰 사업을 추진할 계획이다.",
+      "key_points": [
+        "트럼프는 광소자와 광섬유를 정밀하게 연결하는 광엔진용 유리 부품 제조를 위한 자동화 생산라인을 개발 중이다.",
+        "합성 다이아몬드에 초단펄스 레이저를 쏴 전기가 통하는 흑연 구조를 형성하고, 이를 인터포저로 활용하는 공정을 개발하고 있다.",
+        "트럼프는 극자외선(EUV) 광원 생성용 고출력 레이저를 ASML에 독점 공급하고 있으며, 10여년간 유리 정밀 가공 기술을 축적해왔다."
+      ],
+      "numbers": [
+        "2026.12.10",
+        "5~10년",
+        "2~3년"
+      ],
+      "keywords": [
+        "트럼프",
+        "TRUMPF",
+        "광패키징",
+        "CPO",
+        "합성 다이아몬드",
+        "레이저"
+      ],
+      "stated_outlook": "베르톨트 슈미트 CTO는 향후 5~10년간 CPO 시장이 성장할 것으로 보며, 합성 다이아몬드 기술의 완전한 도입까지는 2~3년이 소요될 것으로 전망했다."
+    },
+    {
+      "id": "1de77ff4e5b6",
+      "sector": "semiconductor",
+      "region": "domestic",
+      "category": "기술·공정",
+      "title": "디아이티, SK하이닉스에 479억원 반도체 장비 공급…작년 매출의 44.4%",
+      "source": "이데일리",
+      "source_type": "경제지 보도",
+      "published": "2026-12-11 11:27",
+      "collected": "2026-12-11",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNUEZacEx1RGcyUzJXVUJlRU0wS25pUHpwQ0lMRjZBRGpfT2RKUGFIWC1OdUladDFxRXVzUmRuY1RIVkhKWDdQbDFhVDcyRURCLUpFdERBYThOLXI1QnFGM0dPLTVxTWROSXhyZmxyNU5sVUVfTi1KbTFkSjNnRDVUZg?oc=5",
+      "trusted_headline": true,
+      "verified_source": false,
+      "summary_status": "link_only",
+      "overview": "원문 자동접근이 제한되어 제목과 원문 링크를 표시합니다.",
+      "key_points": [],
+      "numbers": [],
+      "keywords": [],
+      "stated_outlook": ""
+    },
+    {
+      "id": "a61afd65a8cf",
+      "sector": "semiconductor",
+      "region": "domestic",
+      "category": "기술·공정",
+      "title": "SK하이닉스 말레이시아에 후공정 거점 구축",
+      "source": "IT조선",
+      "source_type": "산업 전문언론",
+      "published": "2026-12-10 21:09",
+      "collected": "2026-12-11",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1PRkhwUXlQSGxNOEQxc0N1d2NuYW1vay1fMVRySFdIRXE4TGtwaXRqUVNuNzJ4QzlJeXUxZmtEMUpCSXAtblFFMllpVzgtaGpBNlhOSUVJcDhkWXRyYXpjbE0xLXZzTEVpVmVPNi1lM2XSAXRBVV95cUxQbzcxVWhETnA3eU1NdjZ1Z1ZHZVRNVWNLcm9OV1ZERmdKWXRPbWVmNTMzLTFnbFFFMG9EME9IYzI2cnYyeXY1dUpuVVoxRUp0Y0ZFSktpWk5QVzVqdkJsZjhzTy1WWC1DTnE4dmJQNUlqNDRCUw?oc=5",
+      "trusted_headline": true,
+      "verified_source": false,
+      "summary_status": "link_only",
+      "overview": "원문 자동접근이 제한되어 제목과 원문 링크를 표시합니다.",
+      "key_points": [],
+      "numbers": [],
+      "keywords": [],
+      "stated_outlook": ""
+    },
+    {
+      "id": "0af48ff2e340",
+      "sector": "battery",
+      "region": "domestic",
+      "category": "기술·공정",
+      "title": "현대차, 전고체 배터리 핵심장비 물갈이…엠플러스가 꿰찼다",
+      "source": "디일렉",
+      "published": "2026-12-11 03:11",
+      "collected": "2026-12-11",
+      "link": "https://www.thelec.kr/news/articleView.html?idxno=66666",
+      "rss_description": "현대자동차가 차세대 전고체 배터리의 양산을 위해 핵심장비를 교체한다. 의왕연구소 파일럿 라인의 신규 장비 공급을 엠플러스가 맡은 것으로 확인됐다.10일 업계에 따르면 현대차는 지난달 경기 의왕연구소 전고체 배터리 파일럿 라인의 전극과 조립공정 장비 협력사로 엠플러스를 선정했다. 노칭(Notching), 스태킹(Stacking), 정밀 디스펜싱(Precision Dispensing) 등 공정 장비가 대상이다. 계약 규모는 수백억원 수준으로 알려졌다.현대차는 지난 2024년 의왕연구소 내 차세대 배터리 연구동에 전고체 배터리 라인을 구",
+      "score": 72,
+      "source_type": "산업 전문언론",
+      "source_rank": 5,
+      "verified_source": true,
+      "overview": "현대자동차가 전고체 배터리 양산을 위한 연구개발용 파일럿 라인의 핵심 장비 공급사를 변경했다. 기존에 장비를 공급했던 성원에너텍의 경영난으로 인해, 현대차는 최근 엠플러스를 경기 의왕연구소 전고체 배터리 파일럿 라인의 전극 및 조립공정 장비 협력사로 선정했다. 이번 교체는 생산라인 증설이 아닌 기존 장비 교체 차원에서 이루어졌다.",
+      "key_points": [
+        "현대차가 의왕연구소 전고체 배터리 파일럿 라인의 핵심 장비 협력사로 엠플러스를 선정함",
+        "대상 장비는 노칭, 스태킹, 정밀 디스펜싱 등 전극 및 조립 공정 장비임",
+        "기존 공급사였던 성원에너텍은 기업회생절차를 밟고 있음"
+      ],
+      "numbers": [
+        "2026.12.10",
+        "2024",
+        "2030"
+      ],
+      "keywords": [
+        "현대자동차",
+        "전고체 배터리",
+        "엠플러스",
+        "의왕연구소",
+        "파일럿 라인"
+      ],
+      "stated_outlook": "현대차는 전고체 배터리를 2030년 전후로 양산하는 것을 목표로 하고 있다."
+    },
+    {
+      "id": "c51583f86259",
+      "sector": "battery",
+      "region": "domestic",
+      "category": "기술·공정",
+      "title": "버려지는 부산물 배터리 소재로…에코프로 '젊은 과학자상' 시상",
+      "source": "ZDNet Korea",
+      "source_type": "산업 전문언론",
+      "published": "2026-12-11 09:35",
+      "collected": "2026-12-11",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFByUlBhZWNlMl9sSWlvNnhGdldUcnpMZzFMaTBlTmE2TU1ZTXhNNTZJX3ZUUlVWbHZYR1NnM3RWbER0Q2I4YVlmT3Fwb0dTcWUwWHVhRGdn?oc=5",
+      "trusted_headline": true,
+      "verified_source": false,
+      "summary_status": "link_only",
+      "overview": "원문 자동접근이 제한되어 제목과 원문 링크를 표시합니다.",
+      "key_points": [],
+      "numbers": [],
+      "keywords": [],
+      "stated_outlook": ""
+    }
+  ],
   "archive_items": [
     {
       "id": "43ff92bd4e22",
