@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-12 20:52 KST",
-  "last_automatic_update_at": "2026-12-12 20:52 KST",
-  "automatic_cycle_started_at": "2026-12-12 20:51 KST",
+  "updated_at": "2026-12-12 21:20 KST",
+  "last_automatic_update_at": "2026-12-12 21:20 KST",
+  "automatic_cycle_started_at": "2026-12-12 21:19 KST",
   "publication_window": {
-    "from": "2026-12-11 20:51 KST",
-    "to": "2026-12-12 20:51 KST"
+    "from": "2026-12-11 21:19 KST",
+    "to": "2026-12-12 21:19 KST"
   },
-  "today_verified_count": 11,
+  "today_verified_count": 1,
   "current_items": [
     {
       "id": "e96da6f36e15",
@@ -284,6 +284,26 @@
         "엔켐"
       ],
       "stated_outlook": "SNE리서치는 향후 북미·유럽 현지 공급 체계 구축, 원료 조달 안정성, ESS 배터리 수명을 늘리는 전해액 배합 기술이 기업 간 경쟁력을 결정할 것으로 전망했다."
+    },
+    {
+      "id": "f5772c890390",
+      "sector": "battery",
+      "region": "domestic",
+      "category": "산업",
+      "title": "美, 수입배터리 등 국가안보 조사 착수…對중국 추가관세 포석",
+      "source": "연합뉴스",
+      "source_type": "통신사 보도",
+      "published": "2026-12-12 11:09",
+      "collected": "2026-12-12",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8xNFhwNXBRVFcwbHdJM29mYU9fWHYzWFFjTDlSazlvQVFmS2t5SUNPY0pIWWJIeGFTVlNGbUZ1NEw2YXdNS25yNTVCRXcwRnZlSjBFbHQ5bzkxUkHSAWBBVV95cUxORmJxNnZIblY1MnhqRWcxZllMRDdmaFJrMzM3a29BT1hsNmNYUGh6UVU3b2x6NWVpR3l3cTBFLWNKd1I5cVZYRi1kUnlYNjhlZGtBMWVRdjBmRG5PWkt6OUw?oc=5",
+      "trusted_headline": true,
+      "verified_source": false,
+      "summary_status": "link_only",
+      "overview": "원문 자동접근이 제한되어 제목과 원문 링크를 표시합니다.",
+      "key_points": [],
+      "numbers": [],
+      "keywords": [],
+      "stated_outlook": ""
     }
   ],
   "archive_items": [
