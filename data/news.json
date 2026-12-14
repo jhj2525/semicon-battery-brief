@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-14 19:03 KST",
-  "last_automatic_update_at": "2026-12-14 19:03 KST",
-  "automatic_cycle_started_at": "2026-12-14 18:59 KST",
+  "updated_at": "2026-12-14 19:45 KST",
+  "last_automatic_update_at": "2026-12-14 19:45 KST",
+  "automatic_cycle_started_at": "2026-12-14 19:45 KST",
   "publication_window": {
-    "from": "2026-12-13 18:59 KST",
-    "to": "2026-12-14 18:59 KST"
+    "from": "2026-12-13 19:45 KST",
+    "to": "2026-12-14 19:45 KST"
   },
-  "today_verified_count": 13,
+  "today_verified_count": 1,
   "current_items": [
     {
       "id": "deee67c6ee48",
@@ -339,6 +339,26 @@
       "published": "2026-12-14 14:19",
       "collected": "2026-12-14",
       "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5xTFlYeU5JT05xSngwTW5CVDBkeERDamhLT180Z3VCOS13UG44NUszZS1PX3dHa0FXdFlBdzRDU21WcXZHLTNfOG5hSWdRSW5Md2dHRlNpQUNVd0E?oc=5",
+      "trusted_headline": true,
+      "verified_source": false,
+      "summary_status": "link_only",
+      "overview": "원문 자동접근이 제한되어 제목과 원문 링크를 표시합니다.",
+      "key_points": [],
+      "numbers": [],
+      "keywords": [],
+      "stated_outlook": ""
+    },
+    {
+      "id": "d19ef7a0e1a0",
+      "sector": "battery",
+      "region": "domestic",
+      "category": "정책",
+      "title": "테슬라 모델Y 6만대 팔려도…LFP 보조금 늘리기는 '글쎄'[현장+]",
+      "source": "블로터",
+      "source_type": "산업 전문언론",
+      "published": "2026-12-14 17:12",
+      "collected": "2026-12-14",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE82a2JGTDZKZWpzUEM4dHp6by1LTGpmbXJZV01vUG9BS0UtNERqVDFKcGNqNHdPWEFKNkJNVC1wZ3RBb19CM05yUWVIUHBwQVFsZnJPXzlrWWF3SmVKaGx5NW9QTDV0RncwMk1XYtIBbEFVX3lxTE82a2JGTDZKZWpzUEM4dHp6by1LTGpmbXJZV01vUG9BS0UtNERqVDFKcGNqNHdPWEFKNkJNVC1wZ3RBb19CM05yUWVIUHBwQVFsZnJPXzlrWWF3SmVKaGx5NW9QTDV0RncwMk1XYg?oc=5",
       "trusted_headline": true,
       "verified_source": false,
       "summary_status": "link_only",
