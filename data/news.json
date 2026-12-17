@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-17 11:30 KST",
-  "last_automatic_update_at": "2026-12-17 11:30 KST",
-  "automatic_cycle_started_at": "2026-12-17 11:26 KST",
+  "updated_at": "2026-12-17 12:17 KST",
+  "last_automatic_update_at": "2026-12-17 12:17 KST",
+  "automatic_cycle_started_at": "2026-12-17 12:16 KST",
   "publication_window": {
-    "from": "2026-12-16 11:26 KST",
-    "to": "2026-12-17 11:26 KST"
+    "from": "2026-12-16 12:16 KST",
+    "to": "2026-12-17 12:16 KST"
   },
-  "today_verified_count": 13,
+  "today_verified_count": 0,
   "current_items": [
     {
       "id": "e105a923cb54",
@@ -242,26 +242,6 @@
       "stated_outlook": "내년에는 연구 성과가 고객과 시장에서 결실을 맺을 수 있도록 사업화에 속도를 낼 계획이며, 기술별 TF를 통해 그룹사 간 공동 개발 및 사업화 방안을 논의하고 오픈 이노베이션과 M&A 등을 활용할 예정이다."
     },
     {
-      "id": "a9db507350a9",
-      "sector": "semiconductor",
-      "region": "domestic",
-      "category": "기술·공정",
-      "title": "에코프로, 전기차 넘어 로봇·ESS·반도체 시장 공략…\"차세대 소재 사업화\"",
-      "source": "서울경제",
-      "source_type": "경제지 보도",
-      "published": "2026-12-17 09:17",
-      "collected": "2026-12-17",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9WRDVsYTZpdkdic2oyMDZIemg4WVJCWWRhYWlKVjVFY3VBWWw1Wkx1UkRyd3lRLUQwYkhrSDYyQ0M1Rk1ieXN6aEtaOEgtQTBiLURlRzJNWWFma3hiRnE3SDVIb2E?oc=5",
-      "trusted_headline": true,
-      "verified_source": false,
-      "summary_status": "link_only",
-      "overview": "원문 자동접근이 제한되어 제목과 원문 링크를 표시합니다.",
-      "key_points": [],
-      "numbers": [],
-      "keywords": [],
-      "stated_outlook": ""
-    },
-    {
       "id": "6d513ea72616",
       "sector": "battery",
       "region": "domestic",
@@ -360,6 +340,27 @@
       "numbers": [],
       "keywords": [],
       "stated_outlook": ""
+    },
+    {
+      "id": "a9db507350a9",
+      "sector": "semiconductor",
+      "region": "domestic",
+      "category": "기술·공정",
+      "title": "에코프로, 전기차 넘어 로봇·ESS·반도체 시장 공략…\"차세대 소재 사업화\"",
+      "source": "서울경제",
+      "source_type": "경제지 보도",
+      "published": "2026-12-17 09:17",
+      "collected": "2026-12-17",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9WRDVsYTZpdkdic2oyMDZIemg4WVJCWWRhYWlKVjVFY3VBWWw1Wkx1UkRyd3lRLUQwYkhrSDYyQ0M1Rk1ieXN6aEtaOEgtQTBiLURlRzJNWWFma3hiRnE3SDVIb2E?oc=5",
+      "trusted_headline": true,
+      "verified_source": false,
+      "summary_status": "link_only",
+      "overview": "원문 자동접근이 제한되어 제목과 원문 링크를 표시합니다.",
+      "key_points": [],
+      "numbers": [],
+      "keywords": [],
+      "stated_outlook": "",
+      "source_rank": 2
     }
   ],
   "archive_items": [
