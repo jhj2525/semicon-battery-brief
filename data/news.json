@@ -1,12 +1,12 @@
 {
-  "updated_at": "2027-01-01 11:45 KST",
-  "last_automatic_update_at": "2027-01-01 11:45 KST",
-  "automatic_cycle_started_at": "2027-01-01 11:44 KST",
+  "updated_at": "2027-01-01 12:49 KST",
+  "last_automatic_update_at": "2027-01-01 12:49 KST",
+  "automatic_cycle_started_at": "2027-01-01 12:49 KST",
   "publication_window": {
-    "from": "2026-12-31 11:44 KST",
-    "to": "2027-01-01 11:44 KST"
+    "from": "2026-12-31 12:49 KST",
+    "to": "2027-01-01 12:49 KST"
   },
-  "today_verified_count": 10,
+  "today_verified_count": 1,
   "current_items": [
     {
       "id": "e105f9a2aea5",
@@ -254,6 +254,26 @@
         "ESS"
       ],
       "stated_outlook": "삼성SDI는 SPE의 단독 운영체제 전환을 통해 고객 수요에 신속하고 유연하게 대응하고, 에너지저장장치(ESS) 시장을 비롯한 다양한 사업 기회를 모색할 계획임"
+    },
+    {
+      "id": "65516e704531",
+      "sector": "battery",
+      "region": "domestic",
+      "category": "기술·공정",
+      "title": "10조 양극재 계약이 1.6조 ‘뚝’…K배터리, 삼원계 줄이고 LFP 속도전",
+      "source": "이데일리",
+      "source_type": "경제지 보도",
+      "published": "2026-12-31 14:42",
+      "collected": "2027-01-01",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOMXF4WGlhdXU1M08wY0dIdEtRWHV6NTMwUm5fNi13OUdBdXJjREFDczY1cnlZMnR5dTIwRFlRVHR4SS1lTTdjWkI3dWFEdHhfeVU1M1ZWeWJid20xZ2RHYUctbjdzdTdOUDZWeV9NcHd1aHByUnk3RE80aEVHSjRUSQ?oc=5",
+      "trusted_headline": true,
+      "verified_source": false,
+      "summary_status": "link_only",
+      "overview": "원문 자동접근이 제한되어 제목과 원문 링크를 표시합니다.",
+      "key_points": [],
+      "numbers": [],
+      "keywords": [],
+      "stated_outlook": ""
     }
   ],
   "archive_items": [
