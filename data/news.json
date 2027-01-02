@@ -1,12 +1,12 @@
 {
-  "updated_at": "2027-01-02 11:42 KST",
-  "last_automatic_update_at": "2027-01-02 11:42 KST",
-  "automatic_cycle_started_at": "2027-01-02 11:41 KST",
+  "updated_at": "2027-01-02 12:33 KST",
+  "last_automatic_update_at": "2027-01-02 12:33 KST",
+  "automatic_cycle_started_at": "2027-01-02 12:30 KST",
   "publication_window": {
-    "from": "2027-01-01 11:41 KST",
-    "to": "2027-01-02 11:41 KST"
+    "from": "2027-01-01 12:30 KST",
+    "to": "2027-01-02 12:30 KST"
   },
-  "today_verified_count": 7,
+  "today_verified_count": 1,
   "current_items": [
     {
       "id": "6ed602253b0e",
@@ -158,6 +158,26 @@
       "published": "2027-01-02 09:13",
       "collected": "2027-01-02",
       "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPMFZwbzRwUEdiME1kRl90alQ0RjVkU2U0R05HdWc0TnBnSDQwQnJ1WktTNUd3aDNaZzl6SHdfQlZuY1c4MnFOX0JobVVOYURCRWhUc0F6RkFiNU9Ib3ZQaW1kTnprQ0xfUzJEOXBDb000UUFVMXl6ODdyYkpZMVhpTw?oc=5",
+      "trusted_headline": true,
+      "verified_source": false,
+      "summary_status": "link_only",
+      "overview": "원문 자동접근이 제한되어 제목과 원문 링크를 표시합니다.",
+      "key_points": [],
+      "numbers": [],
+      "keywords": [],
+      "stated_outlook": ""
+    },
+    {
+      "id": "21b2871b3588",
+      "sector": "battery",
+      "region": "domestic",
+      "category": "산업",
+      "title": "[2027 it피플] 배터리 3사 수장, 中 파고 뚫고 ESS 수익화 승부수",
+      "source": "IT조선",
+      "source_type": "산업 전문언론",
+      "published": "2027-01-02 08:00",
+      "collected": "2027-01-02",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0tZ0hjenRscGtEZ0dqbEVFd3dfeHNJS0pTNUhLbnpmSWVWSUtlNnFXVnhqSG1sa1JTQzVsdDFjMU1Kcm40X2g0eTREeXNXOTMxeGU1M3h2NXBpanQtTmxlcFdrX3pZSWVIdk5aTnY1MUzSAXRBVV95cUxNc3RyQ3c0Wk9Yb1dEc0owY3BET1J2OGRoaUtVUjhIa2RxN2c1UFN1NEFWbjYySjVVanJoSHh1QXQ1ZTNoSkVENFBNaVNncVk4ME53Q1JSN28tal85bDRVcVRXVGhZWDRlWGlvZEJ4Z0xHSndVVw?oc=5",
       "trusted_headline": true,
       "verified_source": false,
       "summary_status": "link_only",
